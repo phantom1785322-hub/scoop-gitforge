@@ -1,0 +1,32 @@
+{
+  "version": "0.1.0",
+  "description": "A beautiful, powerful Git client for terminal and browser",
+  "homepage": "https://github.com/phantom1785322-hub/gitforge",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/phantom1785322-hub/gitforge/releases/download/v0.1.0/gitforge_windows_amd64.tar.gz",
+      "hash": "PLACEHOLDER_SHA256_AMD64",
+      "extract_dir": "."
+    },
+    "arm64": {
+      "url": "https://github.com/phantom1785322-hub/gitforge/releases/download/v0.1.0/gitforge_windows_arm64.tar.gz",
+      "hash": "PLACEHOLDER_SHA256_ARM64",
+      "extract_dir": "."
+    }
+  },
+  "bin": "gitforge.exe",
+  "checkver": {
+    "github": "https://github.com/phantom1785322-hub/gitforge"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/phantom1785322-hub/gitforge/releases/download/v$version/gitforge_windows_amd64.tar.gz"
+      },
+      "arm64": {
+        "url": "https://github.com/phantom1785322-hub/gitforge/releases/download/v$version/gitforge_windows_arm64.tar.gz"
+      }
+    }
+  }
+}
